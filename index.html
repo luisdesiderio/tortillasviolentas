@@ -23,9 +23,11 @@
     .item:nth-child(3) { border-color: #e887a0; background: linear-gradient(110deg, #ffe1e7, #fff8f8); box-shadow: 0 4px 0 #f0b1c0; }
     .item:hover { transform: translateY(-2px); }
     .item strong:last-child { white-space: nowrap; color: #d72d27; font-size: 1.1rem; }
-    .logo-section { margin: 0 0 24px; padding: 18px; border: 2px solid #c7df8a; border-radius: 18px; background: linear-gradient(135deg, #f3fbdc, #fffdf7); }
+    .logo-section { margin: 24px 0 0; padding: 18px; border: 2px solid #c7df8a; border-radius: 18px; background: linear-gradient(135deg, #f3fbdc, #fffdf7); }
     .logo-section h2 { margin: 0; color: #176b3a; font-size: 1.35rem; }
-    .logo { display: block; width: min(100%, 260px); height: auto; margin: 10px auto 0; border-radius: 18px; box-shadow: 0 5px 16px #41632633; }
+    .logo { display: block; width: min(100%, 300px); height: auto; margin: 10px auto 0; }
+    .brand-message { margin: 16px 0 0; color: #245e34; font-size: 1.05rem; font-weight: 750; line-height: 1.5; }
+    .brand-message + .brand-message { margin-top: 8px; }
     .order { display: block; padding: 16px 22px; border: 0; border-radius: 999px; background: linear-gradient(100deg, #11b85b, #21d36b); box-shadow: 0 5px 0 #079447; color: white; font: inherit; font-weight: 800; text-decoration: none; transition: transform .18s ease, box-shadow .18s ease; }
     .order:hover { transform: translateY(-2px); box-shadow: 0 7px 0 #079447; }
     @media (max-width: 480px) { body { padding: 16px 12px; background-attachment: scroll; } main { border-radius: 20px; } .content { padding: 20px 16px; } }
@@ -48,11 +50,13 @@
         <div class="item"><strong>Tortilla Violenta</strong><strong>$1.50</strong></div>
         <div class="item"><strong>Tortilla Full</strong><strong>$2.00</strong></div>
       </section>
+      <a class="order" href="https://wa.me/593988775143">Pedir por WhatsApp</a>
       <section class="logo-section" aria-labelledby="logo-heading">
         <h2 id="logo-heading">Nuestro logo</h2>
-        <img class="logo" src="logo-tortilla.svg" alt="Logo verde de Tortillas Violentas con una tortilla de maíz y hojas">
+        <img class="logo" src="logo-tortilla.svg" alt="Ilustración nueva de tortillas apiladas con chile y hojas verdes">
+        <p class="brand-message">Hacer tortillas que piquen rico y alegren el día.</p>
+        <p class="brand-message">Que todo Guayaquil pruebe una Tortilla Violenta.</p>
       </section>
-      <a class="order" href="https://wa.me/593988775143">Pedir por WhatsApp</a>
     </div>
   </main>
 </body>
