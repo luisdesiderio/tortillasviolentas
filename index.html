@@ -13,6 +13,9 @@
     .brand { display: grid; justify-items: center; padding: 25px 16px 21px; background: linear-gradient(115deg, #e92e34, #ff711c 65%, #ff9a19); }
     h1 { margin: 0; color: white; font-size: clamp(1.7rem, 7vw, 2.45rem); line-height: 1.15; text-shadow: 0 2px 3px #8f1b1b66; }
     .content { padding: 24px; }
+    .welcome { margin: 0 0 20px; padding: 18px; border: 2px solid #ffc06a; border-radius: 18px; background: linear-gradient(135deg, #fff1ce, #fff9e9); }
+    .welcome h2 { margin: 0 0 8px; color: #c83a24; font-size: 1.5rem; }
+    .welcome p { margin: 0; line-height: 1.6; }
     .tagline { display: inline-block; margin: 0 0 23px; padding: 8px 15px; border-radius: 999px; background: #fff0b0; color: #82350b; font-weight: 750; }
     .menu { display: grid; gap: 12px; margin: 0 0 24px; }
     .item { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 18px; border: 2px solid #f5bb55; border-radius: 15px; background: linear-gradient(110deg, #fff5d5, #fffdf7); text-align: left; box-shadow: 0 4px 0 #f7d893; transition: transform .18s ease, box-shadow .18s ease; }
@@ -35,6 +38,10 @@
       <h1>🌶️ TORTILLAS VIOLENTAS 🌶️</h1>
     </header>
     <div class="content">
+      <section class="welcome" aria-labelledby="welcome-heading">
+        <h2 id="welcome-heading">¡Bienvenidos, causas!</h2>
+        <p>Hola, te doy la bienvenida a nuestro emprendimiento de tortillas: Clásica, Violenta y Full. ¡Te las puedes comer a toda hora! No te quedes con una leona violenta.</p>
+      </section>
       <p class="tagline">Las más ricas de Guayaquil</p>
       <section class="menu" aria-label="Menú">
         <div class="item"><strong>Tortilla Clásica</strong><strong>$1.00</strong></div>
