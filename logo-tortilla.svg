@@ -1,57 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-labelledby="logo-title logo-description">
-  <title id="logo-title">Tortillas Violentas</title>
-  <desc id="logo-description">Emblema ilustrado con una tortilla dorada, chile y hojas verdes, con el lema Las más ricas de Guayaquil.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" role="img" aria-labelledby="title">
+  <title id="title">Logo de una tortilla con hojas verdes</title>
   <defs>
-    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#f9ffd9"/>
-      <stop offset="1" stop-color="#e4f2aa"/>
-    </linearGradient>
-    <radialGradient id="masa" cx=".36" cy=".29" r=".78">
-      <stop stop-color="#fff5a9"/>
-      <stop offset=".68" stop-color="#ffd05b"/>
-      <stop offset="1" stop-color="#dc9028"/>
+    <radialGradient id="maize" cx=".35" cy=".3" r=".8">
+      <stop stop-color="#fff5a8"/>
+      <stop offset=".72" stop-color="#ffd05b"/>
+      <stop offset="1" stop-color="#e69a2b"/>
     </radialGradient>
-    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#77c94b"/>
-      <stop offset="1" stop-color="#218046"/>
-    </linearGradient>
-    <clipPath id="tortilla-clip">
-      <path d="M283 277c40-47 117-68 183-56 70-18 153 13 171 72 33 49 17 130-32 160-44 42-119 53-185 36-67 16-143-10-162-67-31-48-19-111 25-145Z"/>
-    </clipPath>
   </defs>
-  <rect x="28" y="28" width="844" height="844" rx="115" fill="url(#badge)" stroke="#176b3a" stroke-width="18"/>
-  <rect x="48" y="48" width="804" height="804" rx="98" fill="none" stroke="#8ebc43" stroke-width="5" stroke-dasharray="5 17"/>
-  <path d="M189 93h522l-32 78H221Z" fill="#176b3a" stroke="#0d552e" stroke-width="6" stroke-linejoin="round"/>
-  <text x="450" y="145" text-anchor="middle" fill="#fff8d8" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="5">SABOR ECUATORIANO</text>
-  <path d="M314 290c40-47 117-68 183-56 70-18 153 13 171 72 33 49 17 130-32 160-44 42-119 53-185 36-67 16-143-10-162-67-31-48-19-111 25-145Z" transform="translate(0 11)" fill="#995425" opacity=".28"/>
-  <path d="M283 277c40-47 117-68 183-56 70-18 153 13 171 72 33 49 17 130-32 160-44 42-119 53-185 36-67 16-143-10-162-67-31-48-19-111 25-145Z" fill="url(#masa)" stroke="#bd7628" stroke-width="8"/>
-  <g clip-path="url(#tortilla-clip)" fill="#9d5124" opacity=".68">
-    <ellipse cx="354" cy="300" rx="13" ry="8" transform="rotate(-20 354 300)"/>
-    <ellipse cx="432" cy="271" rx="9" ry="13" transform="rotate(12 432 271)"/>
-    <ellipse cx="514" cy="292" rx="15" ry="8" transform="rotate(-12 514 292)"/>
-    <ellipse cx="594" cy="329" rx="10" ry="14" transform="rotate(24 594 329)"/>
-    <ellipse cx="377" cy="365" rx="12" ry="8" transform="rotate(17 377 365)"/>
-    <ellipse cx="480" cy="348" rx="8" ry="12" transform="rotate(-14 480 348)"/>
-    <ellipse cx="550" cy="391" rx="14" ry="8" transform="rotate(13 550 391)"/>
-    <ellipse cx="329" cy="405" rx="8" ry="13" transform="rotate(-19 329 405)"/>
-    <ellipse cx="433" cy="430" rx="14" ry="8" transform="rotate(8 433 430)"/>
-    <ellipse cx="606" cy="410" rx="8" ry="12" transform="rotate(20 606 410)"/>
+  <circle cx="110" cy="110" r="103" fill="#176b3a" stroke="#b4e84d" stroke-width="7"/>
+  <circle cx="110" cy="110" r="84" fill="#fff9e6"/>
+  <path d="M56 77c18-22 70-32 99-12 24 17 30 58 14 84-17 27-66 37-99 18-31-18-37-64-14-90Z" fill="url(#maize)" stroke="#d58b23" stroke-width="4"/>
+  <g fill="#a95825" opacity=".8">
+    <ellipse cx="82" cy="89" rx="5" ry="3"/><ellipse cx="122" cy="79" rx="4" ry="5"/>
+    <ellipse cx="150" cy="104" rx="6" ry="3"/><ellipse cx="98" cy="123" rx="5" ry="4"/>
+    <ellipse cx="137" cy="144" rx="5" ry="3"/><ellipse cx="74" cy="139" rx="3" ry="5"/>
+    <ellipse cx="113" cy="101" rx="3" ry="4"/>
   </g>
-  <path d="M312 322c55-43 129-48 184-26m-187 90c53-25 107-26 155-11m50 91c41-6 69-22 92-47" fill="none" stroke="#fff0a1" stroke-width="8" stroke-linecap="round" opacity=".75"/>
-  <path d="M625 389c-6-38 10-72 49-100 11 38-5 72-49 100Z" fill="url(#leaf)" stroke="#176b3a" stroke-width="7" stroke-linejoin="round"/>
-  <path d="M620 399c-33-29-43-63-31-101 34 22 47 57 31 101Z" fill="#62b947" stroke="#176b3a" stroke-width="7" stroke-linejoin="round"/>
-  <path d="m621 397 21-74m-22 76-25-76" fill="none" stroke="#e9f4ad" stroke-width="6" stroke-linecap="round"/>
-  <path d="M204 359c34-20 75-14 102 9-27 28-68 34-102-9Zm4 1 77 13" fill="#40a54d" stroke="#176b3a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M693 353c-31-23-73-21-102 0 24 31 65 40 102 0Zm-5 1-76 6" fill="#69b947" stroke="#176b3a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="m450 499 13 25 28 4-20 19 5 28-26-13-25 13 5-28-20-19 28-4Z" fill="#f2bd38" stroke="#176b3a" stroke-width="4" stroke-linejoin="round"/>
-  <text x="450" y="625" text-anchor="middle" fill="#176b3a" font-family="Georgia,serif" font-size="55" font-weight="700" letter-spacing="8">TORTILLAS</text>
-  <text x="450" y="714" text-anchor="middle" fill="#318544" font-family="Georgia,serif" font-size="82" font-style="italic" font-weight="700">Violentas</text>
-  <path d="M268 750c108 26 256 26 364 0" fill="none" stroke="#83ae3d" stroke-width="5" stroke-linecap="round"/>
-  <text x="450" y="796" text-anchor="middle" fill="#315d32" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="1">Las más ricas de Guayaquil</text>
-  <path d="M164 610c8-13 25-13 33 0 8-13 25-13 33 0 0 20-33 38-33 38s-33-18-33-38Z" fill="#6eac3b"/>
-  <path d="M670 610c8-13 25-13 33 0 8-13 25-13 33 0 0 20-33 38-33 38s-33-18-33-38Z" fill="#6eac3b"/>
-  <circle cx="169" cy="235" r="8" fill="#df9d26"/>
-  <circle cx="730" cy="245" r="8" fill="#df9d26"/>
-  <path d="m174 197 8 15 17 3-12 12 3 17-16-8-15 8 3-17-12-12 17-3Z" fill="#8ebc43"/>
-  <path d="m721 193 8 15 17 3-12 12 3 17-16-8-15 8 3-17-12-12 17-3Z" fill="#8ebc43"/>
+  <path d="M125 164c-3-24 7-44 29-59 5 21-4 42-29 59Z" fill="#2e9b4f" stroke="#176b3a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M124 164c-17-20-20-41-10-63 17 14 21 36 10 63Z" fill="#65bd42" stroke="#176b3a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m124 164 8-44m-8 43-10-45" fill="none" stroke="#e8f7a5" stroke-width="3" stroke-linecap="round"/>
 </svg>
